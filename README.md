@@ -33,22 +33,25 @@ Automation follows **Page Object Model** to maintain clean and scalable code.
 
 ---
 
-## 📂 Project Structure
-
 Janitri-Login-Automation
 │
-├── src/main/java
-│ ├── BasePage
-│ │ ├── BaseTest.java # WebDriver Setup & teardown
-│ │ └── Screenshots.java # Utility to take screenshots
-│ ├── Pages
-│ └── LoginPage.java # Page Object for Login Page
+├── src
+│   ├── main
+│   │   └── java
+│   │       ├── BasePage
+│   │       │   ├── BaseTest.java
+│   │       │   └── Screenshots.java
+│   │       │
+│   │       └── Pages
+│   │           └── LoginPage.java
+│   │
+│   └── test
+│       └── java
+│           └── Test
+│               └── LoginTest.java
 │
-├── src/test/java
-│ └── Test
-│ └── LoginTest.java # Test cases for Login Page
-│
-├── Screenshots/ # Screenshots captured during tests
-├── pom.xml # Maven dependencies
-└── testng.xml # TestNG test suite
+├── Screenshots
+├── pom.xml
+├── testng.xml
+└── README.md
 
